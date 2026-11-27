@@ -1,0 +1,5 @@
+# Pacote gerado para o Netlify (recriado por gerar-pacote.py)
+evolua-site.zip
+# Configurações locais do editor/assistente
+.claude/
+__pycache__/
