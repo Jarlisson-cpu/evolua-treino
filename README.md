@@ -1,6 +1,10 @@
 # Evolua — Treino & Dieta 💪
 
-🌐 **No ar:** https://evolua-treino.netlify.app
+🌐 **No ar:**
+- GitHub Pages: https://jarlisson-cpu.github.io/evolua-treino/
+- Netlify: https://evolua-treino.netlify.app
+
+📦 **Código:** https://github.com/Jarlisson-cpu/evolua-treino
 
 Sistema de treino de academia que monta o treino, acompanha a evolução e organiza a alimentação conforme o objetivo da pessoa. Funciona no navegador e **pode ser instalado no celular como app** (PWA), inclusive offline.
 
@@ -68,7 +72,9 @@ Importe o repositório do GitHub em https://vercel.com/new (sem configuração e
 
 ## Publicar uma atualização
 
-Ao alterar arquivos, aumente a versão em `sw.js` (`const VERSION = 'evolua-v2'`) para os celulares baixarem a versão nova.
+1. Aumente a versão em `sw.js` (ex.: `const VERSION = 'evolua-v5'`) para os celulares baixarem a versão nova.
+2. **GitHub Pages:** `git add -A`, `git commit -m "..."` e `git push` — o site atualiza sozinho em ~1 minuto.
+3. **Netlify:** rode `python gerar-pacote.py` e arraste o `evolua-site.zip` na aba *Deploys* do projeto.
 
 ## Estrutura
 
